@@ -1,0 +1,38 @@
+﻿@model MelvinMetalesMecanica.Models.RegistroViewModel
+
+<div class="container mt-5" style="max-width:400px">
+
+	<h2 class="text-center mb-4">Registrar Usuario</h2>
+
+	<form asp-action="Registrar" method="post">
+
+		<div class="mb-3">
+			<label>Nombre</label>
+			<input asp-for="Nombre" class="form-control" />
+		</div>
+
+		<div class="mb-3">
+			<label>Correo</label>
+			<input asp-for="Correo" class="form-control" />
+		</div>
+
+		<div class="mb-3">
+			<label>Contraseña</label>
+			<input asp-for="Password" type="password" class="form-control" />
+		</div>
+
+		<div class="mb-3">
+			<label>Rol</label>
+			<select asp-for="Rol" class="form-control">
+				<option value="Usuario">Usuario</option>
+				<option value="Administrador">Administrador</option>
+			</select>
+		</div>
+
+		<button type="submit" class="btn btn-primary w-100">
+			Registrar
+		</button>
+
+	</form>
+
+</div>

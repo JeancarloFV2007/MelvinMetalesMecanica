@@ -1,0 +1,38 @@
+﻿@model MelvinMetalesMecanica.Models.LoginViewModel
+
+<div class="container mb-5" style="max-width:400px">
+
+	<h2 class="text-center mb-4">Iniciar Sesion</h2>
+
+	<form asp-action="Index" method="post">
+
+		<div class="mb-3">
+			<label>Correo</label>
+			<input asp-for="Correo" class="form-controll" />
+		</div>
+
+		<div class="mb-3">
+			<label>Contraseña</label>
+			<input asp-for="Password" type="password" class="form-control" />
+		</div>
+
+		<button type="submit" class="btn btn-primary w-100">
+			Iniciar Sesion
+		</button>
+
+		<div class="text-center mt-3">
+			<a asp-controller="Login" asp-action="Registrar" class="btn btn-secondary">
+				Registrar Usuario
+			</a>
+		</div>
+
+		@if(ViewBag.Error != null)
+		{
+			<div class="alert alert-danger">
+				@ViewBag.Error
+			</div>
+		}
+
+	</form>
+
+</div>
